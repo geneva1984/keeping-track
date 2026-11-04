@@ -15,7 +15,7 @@ export default function PrivacyPolicy() {
 
         <div className="bg-panel border border-line rounded-2xl p-6 sm:p-8 mt-4">
           <h1 className="font-serif text-2xl font-semibold mb-1">Privacy Policy</h1>
-          <p className="text-xs text-ink-soft mb-6">CareCrew by Third Act Exchange · Last updated 15 September 2026</p>
+          <p className="text-xs text-ink-soft mb-6">CareCrew by Third Act Exchange · Last updated 5 November 2026</p>
 
           <div className="rounded-lg bg-gold-soft border border-gold/30 px-4 py-3 mb-6">
             <p className="text-sm text-ink leading-relaxed">
@@ -31,9 +31,8 @@ export default function PrivacyPolicy() {
             <section>
               <h2 className="font-serif text-lg font-semibold mb-2">Who runs CareCrew</h2>
               <p>
-                CareCrew is provided by Third Act Exchange
-                [insert legal entity name / ABN]. If you have questions about this policy or your data, contact us
-                at [insert contact email].
+                CareCrew is provided by Third Act Exchange (My Care Passport Pty Ltd, ABN 41 609 805 610). If you
+                have questions about this policy or your data, contact us at thirdactexchange@gmail.com.
               </p>
             </section>
 
@@ -80,9 +79,8 @@ export default function PrivacyPolicy() {
                 Data is stored with Supabase (database, authentication, and file storage) and the app itself is
                 hosted on Vercel. These are our sub-processors — they store and transmit the data on our behalf
                 under their own security and privacy commitments, but do not use it for their own purposes. Data
-                is encrypted in transit (HTTPS). The physical region your data is stored in depends on which
-                Supabase project region was selected when this family log was set up — [insert region, e.g.
-                Sydney, Australia] — check your Supabase project settings to confirm.
+                is encrypted in transit (HTTPS). Your data is stored in Sydney, Australia (Supabase region
+                ap-southeast-2).
               </p>
             </section>
 
@@ -100,7 +98,7 @@ export default function PrivacyPolicy() {
               <p>
                 Data is kept for as long as your family log exists. There is currently no self-service "delete my
                 account" button in the app — to request deletion of your account or your family's data, contact us
-                at [insert contact email] and we'll action it. A family administrator can also remove individual
+                at thirdactexchange@gmail.com and we'll action it. A family administrator can also remove individual
                 entries, appointments, to do items, or handbook photos directly within the app at any time.
               </p>
             </section>
@@ -109,7 +107,7 @@ export default function PrivacyPolicy() {
               <h2 className="font-serif text-lg font-semibold mb-2">Your rights</h2>
               <p>
                 You can ask to access, correct, or delete the personal information we hold about you by contacting
-                [insert contact email]. If you believe information about the care recipient should be corrected or
+                thirdactexchange@gmail.com. If you believe information about the care recipient should be corrected or
                 removed and you're not able to do so yourself in the app, contact your family's administrator or
                 us directly.
               </p>
